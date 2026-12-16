@@ -11,7 +11,7 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.12.0" />
-    <PackageReference Include="TUnit" Version="1.3.25" />
+    <PackageReference Include="TUnit" Version="1.95.0" />
     <PackageReference Include="FluentAssertions" Version="7.0.0" />
   </ItemGroup>
 
